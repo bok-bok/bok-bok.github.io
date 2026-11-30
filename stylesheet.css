@@ -133,7 +133,7 @@ h2 {
   padding-top: 20px;
   margin: 0;
   font-family: 'Lato', Verdana, Helvetica, sans-serif;
-  font-size: 32px;
+  font-size: 48px;
   color: #2c3e50;
   text-align: center;
   font-weight: 700;
@@ -234,6 +234,8 @@ span.highlight {
 }
 
 .profile-section .name {
+  font-size: 48px;
+  line-height: 1.2;
   color: #2c3e50;
   margin-bottom: 15px;
 }
@@ -320,12 +322,23 @@ span.highlight {
     border-radius: 8px;
   }
   
-  .name {
-    font-size: 28px;
+  .name,
+  .profile-section .name {
+    font-size: 38px;
   }
   
   /* .spotlight-badge {
     font-size: 9px;
     padding: 3px 6px;
   } */
+}
+/* University logo, top left */
+.uni-logo {
+  display: block;
+  padding: 10px 15px 0;
+}
+
+.uni-logo img {
+  height: 48px;
+  width: auto;
 }
